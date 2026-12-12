@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN" data-appearance="auto">
+  <head>
+    <script>
+      ;(() => {
+        const root = document.documentElement
+        // appearance is injected into this template at build time, so the very
+        // first paint can follow the site config instead of only the browser
+        // preferences and the storage
+        const appearance = root.dataset.appearance || 'auto'
+        const prefersDark = window.matchMedia(
+          '(prefers-color-scheme: dark)',
+        ).matches
+        let isDark = false
+
+        if (appearance === 'force-dark') {
+          isDark = true
+        } else if (appearance === 'force-auto') {
+          isDark = prefersDark
+        } else if (appearance === 'light') {
+          isDark = false
+        } else {
+          const fallback = appearance === 'dark' ? 'dark' : 'auto'
+          const preference =
+            localStorage.getItem('vuepress-color-scheme') || fallback
+
+          isDark = preference === 'auto' ? prefersDark : preference === 'dark'
+        }
+
+        root.dataset.theme = isDark ? 'dark' : 'light'
+      })()
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="generator" content="VuePress 2.0.0-rc.33" />
+    <style>
+      :root {
+        --vp-c-bg: #fff;
+      }
+
+      html[data-theme='dark'] {
+        --vp-c-bg: #1b1b1f;
+      }
+
+      html,
+      body {
+        background-color: var(--vp-c-bg);
+      }
+
+      /* the theme css is loaded asynchronously, so the first paint has to use
+         the theme text color to avoid a flash of the browser default color */
+      body {
+        color: #3c3c43;
+      }
+
+      html[data-theme='dark'] body {
+        color: #dfdfd6;
+      }
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"首页","image":[""],"dateModified":"2026-12-01T08:33:21.000Z","author":[]}</script><meta property="og:url" content="http://docs.terraria.ink/zh/"><meta property="og:site_name" content="TShock中文插件库"><meta property="og:title" content="首页"><meta property="og:type" content="article"><meta property="og:locale" content="zh-CN"><meta property="og:updated_time" content="2026-12-01T08:33:21.000Z"><meta property="article:modified_time" content="2026-12-01T08:33:21.000Z"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="26x26" href="/images/icons/boom.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="application-name" content="TShock中文插件库"><meta name="apple-mobile-web-app-title" content="TShock中文插件库"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="apple-touch-icon" href="/favicon.ico"><link rel="mask-icon" href="/favicon.ico" color="#3eaf7c"><meta name="msapplication-TileColor" content="#3eaf7c"><meta name="theme-color" content="#3eaf7c"><title>首页 | TShock中文插件库</title><meta name="description" content="插件&工具&BOT">
+    <link rel="preload" href="/assets/style-DWq08zIj.css" as="style"><link rel="stylesheet" href="/assets/style-DWq08zIj.css">
+    <link rel="modulepreload" href="/assets/app-CN1CwKmq.js"><link rel="modulepreload" href="/assets/README-Buvw1GJI.js">
+    
+  </head>
+  <body>
+    <div id="app"><!--[--><div class="vp-theme-container" data-v-810ec27a data-v-9654e69f><!--[--><!--]--><!--[--><span tabindex="-1" data-v-c2a3265f></span><a href="#vp-content" class="vp-skip-link visually-hidden" data-v-c2a3265f>跳转到正文</a><!--]--><!----><header class="vp-nav" data-v-9654e69f data-v-0b0d9f1b><div class="vp-navbar home top" data-v-0b0d9f1b data-v-d395b915><div class="wrapper" data-v-d395b915><div class="container" data-v-d395b915><div class="title" data-v-d395b915><div class="vp-navbar-title" data-v-d395b915 data-v-345bdd63><a class="route-link title" href="/zh/" title="TShock中文插件库" data-v-345bdd63><!--[--><!--]--><!--[--><img class="vp-image logo" src="/images/hero.png" alt data-v-1db68470><!--]--><span data-v-345bdd63>TShock中文插件库</span><!--[--><!--]--></a></div></div><div class="content" data-v-d395b915><div class="content-body" data-v-d395b915><!--[--><!--]--><div class="vp-navbar-search search" data-v-d395b915 data-v-9d573118><!--[--><button type="button" class="vp-search-button" aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" class="icon search-icon" viewBox="0 0 1024 1024" fill="currentColor" aria-label="search icon"><path d="M192 480a256 256 0 1 1 512 0 256 256 0 0 1-512 0m631.776 362.496-143.2-143.168A318.464 318.464 0 0 0 768 480c0-176.736-143.264-320-320-320S128 303.264 128 480s143.264 320 320 320a318.016 318.016 0 0 0 184.16-58.592l146.336 146.368c12.512 12.48 32.768 12.48 45.28 0 12.48-12.512 12.48-32.768 0-45.28"></path></svg><div class="vp-search-placeholder">搜索</div><div class="vp-search-key-hints"><kbd class="vp-search-key">Ctrl</kbd><kbd class="vp-search-key">K</kbd></div></button><!--]--></div><nav aria-label="主导航" class="vp-nav-menu vp-navbar-menu menu" data-v-d395b915 data-v-b164d588><ul class="list" data-v-b164d588><!--[--><li class="" data-v-b164d588><a class="route-link vp-link link vp-nav-menu-link vp-navbar-menu-link" href="/zh/guide/get-start.html" data-v-b164d588 data-v-b812fa9a data-v-3271ed2f><!--[--><!----><span dir="auto" data-v-b812fa9a>插件文档</span><!--]--></a></li><li class="" data-v-b164d588><a class="route-link vp-link link vp-nav-menu-link vp-navbar-menu-link" href="/zh/tshock/get-start.html" data-v-b164d588 data-v-b812fa9a data-v-3271ed2f><!--[--><!----><span dir="auto" data-v-b812fa9a>TShock教程</span><!--]--></a></li><li class="" data-v-b164d588><a class="route-link vp-link link vp-nav-menu-link vp-navbar-menu-link" href="/zh/tshock-wiki/get-start.html" data-v-b164d588 data-v-b812fa9a data-v-3271ed2f><!--[--><!----><span dir="auto" data-v-b812fa9a>TShock Wiki镜像</span><!--]--></a></li><!--]--></ul></nav><!----><div class="vp-nav-appearance vp-navbar-appearance appearance" data-v-d395b915 data-v-ccc329f0><!----><button class="vp-switch vp-switch-appearance" type="button" role="switch" title aria-label="切换颜色模式" aria-checked="false" data-v-ccc329f0 data-v-2f89a53a data-v-f78ae58e><span class="check" data-v-f78ae58e><span class="icon" data-v-f78ae58e><!--[--><span class="vpi-sun sun" aria-hidden="true" data-v-2f89a53a></span><span class="vpi-moon moon" aria-hidden="true" data-v-2f89a53a></span><!--]--></span></span></button></div><ul class="vp-social-links vp-nav-social-links vp-navbar-social-links social-links" data-v-d395b915 data-v-4ac95f57 data-v-4aad2b50><!--[--><li data-v-4aad2b50><a class="vp-social-link no-icon" href="https://github.com/UnrealMultiple/TShockPlugin" aria-label="github" target="_blank" rel="me noopener" data-v-4aad2b50 data-v-c76393c9><iconify-icon class="vp-icon" icon="simple-icons:github" sizing="height" height="1em" data-v-c76393c9></iconify-icon></a></li><!--]--></ul><!----><!--[--><!--]--><button type="button" class="vp-navbar-hamburger hamburger" aria-label="菜单" aria-expanded="false" data-v-d395b915 data-v-2b22377f><span class="container" aria-hidden="true" data-v-2b22377f><span class="top" data-v-2b22377f></span><span class="middle" data-v-2b22377f></span><span class="bottom" data-v-2b22377f></span></span></button></div></div></div></div><div class="divider" data-v-d395b915><div class="divider-line" data-v-d395b915></div></div></div><!----></header><!----><!----><div class="vp-content is-home" id="vp-content" vp-content data-v-9654e69f data-v-4d856dec><div class="vp-home" data-v-4d856dec data-v-3a9f3ca6><!--[--><!--]--><div class="vp-hero vp-home-hero" data-v-3a9f3ca6 data-v-93bbec39><div class="container" data-v-93bbec39><div class="main" data-v-93bbec39><!--[--><!--]--><!--[--><h1 class="heading" data-v-93bbec39><span dir="auto" class="name clip" data-v-93bbec39>TShock中文插件库</span><span dir="auto" class="text" data-v-93bbec39>插件&工具&BOT</span></h1><!----><!--]--><!--[--><!--[--><!--[--><!--[--><!--[--><div class="vp-hero-actions" data-v-810ec27a><!--[--><div class="vp-hero-action" data-v-810ec27a><a class="route-link vp-button no-icon medium brand" href="/zh/tshock/get-start.html" data-v-810ec27a data-v-dff2498b><!--[--><iconify-icon class="vp-icon vp-hero-action-icon" icon="lucide:book-check" sizing="height" height="1em" data-v-810ec27a></iconify-icon><span data-v-810ec27a>TShock教程</span><!--]--></a></div><div class="vp-hero-action" data-v-810ec27a><a class="route-link vp-button no-icon medium brand" href="/zh/tshock-wiki/get-start.html" data-v-810ec27a data-v-dff2498b><!--[--><iconify-icon class="vp-icon vp-hero-action-icon" icon="lucide:book-open" sizing="height" height="1em" data-v-810ec27a></iconify-icon><span data-v-810ec27a>TShock Wiki 镜像</span><!--]--></a></div><div class="vp-hero-action" data-v-810ec27a><a class="route-link vp-button no-icon medium brand" href="/zh/guide/get-start.html" data-v-810ec27a data-v-dff2498b><!--[--><iconify-icon class="vp-icon vp-hero-action-icon" icon="lucide:unplug" sizing="height" height="1em" data-v-810ec27a></iconify-icon><span data-v-810ec27a>插件文档</span><!--]--></a></div><div class="vp-hero-action" data-v-810ec27a><a class="route-link vp-button no-icon medium brand" href="/zh/other/get-start.html" data-v-810ec27a data-v-dff2498b><!--[--><iconify-icon class="vp-icon vp-hero-action-icon" icon="lucide:briefcase" sizing="height" height="1em" data-v-810ec27a></iconify-icon><span data-v-810ec27a>其他文档</span><!--]--></a></div><div class="vp-hero-action" data-v-810ec27a><a class="route-link vp-button no-icon medium brand" href="/zh/plugin-dev/get-start.html" data-v-810ec27a data-v-dff2498b><!--[--><iconify-icon class="vp-icon vp-hero-action-icon" icon="lucide:code-xml" sizing="height" height="1em" data-v-810ec27a></iconify-icon><span data-v-810ec27a>插件开发</span><!--]--></a></div><!--]--></div><!--]--><!--]--><!--]--><!--]--><!--]--><!----><!--[--><!--]--></div><!----></div></div><!--[--><!--]--><!--[--><!--]--><div class="vp-features vp-home-features" data-v-3a9f3ca6 data-v-c3bd9ba9><div class="container" data-v-c3bd9ba9><ul class="items" data-v-c3bd9ba9><!--[--><li class="grid-3 item" data-v-c3bd9ba9><div class="vp-link no-icon vp-feature" data-v-c3bd9ba9 data-v-109ac822 data-v-3271ed2f><!--[--><article class="box" data-v-109ac822><div class="icon" data-v-109ac822><iconify-icon class="vp-icon" icon="lucide:book-marked" sizing="height" height="1em" data-v-109ac822></iconify-icon></div><h2 class="title" data-v-109ac822><bdi data-v-109ac822>社区支持</bdi></h2><p class="details" data-v-109ac822><bdi data-v-109ac822>由TShock服务器中文社区支持</bdi></p><!----></article><!--]--></div></li><li class="grid-3 item" data-v-c3bd9ba9><div class="vp-link no-icon vp-feature" data-v-c3bd9ba9 data-v-109ac822 data-v-3271ed2f><!--[--><article class="box" data-v-109ac822><div class="icon" data-v-109ac822><iconify-icon class="vp-icon" icon="lucide:box" sizing="height" height="1em" data-v-109ac822></iconify-icon></div><h2 class="title" data-v-109ac822><bdi data-v-109ac822>插件管理器</bdi></h2><p class="details" data-v-109ac822><bdi data-v-109ac822>可以使用APM安装、更新插件</bdi></p><!----></article><!--]--></div></li><li class="grid-3 item" data-v-c3bd9ba9><div class="vp-link no-icon vp-feature" data-v-c3bd9ba9 data-v-109ac822 data-v-3271ed2f><!--[--><article class="box" data-v-109ac822><div class="icon" data-v-109ac822><iconify-icon class="vp-icon" icon="lucide:heart" sizing="height" height="1em" data-v-109ac822></iconify-icon></div><h2 class="title" data-v-109ac822><bdi data-v-109ac822>熙恩我喜欢你</bdi></h2><p class="details" data-v-109ac822><bdi data-v-109ac822>熙恩我喜欢你 :)</bdi></p><!----></article><!--]--></div></li><!--]--></ul></div></div><!--[--><!--]--><div class="vp-home-content vp-doc container" data-v-3a9f3ca6 data-v-f5c39bd9><!--[--><div data-v-3a9f3ca6></div><!--]--></div></div></div><footer class="vp-footer" data-v-9654e69f data-v-fc01aedb><div class="container" data-v-fc01aedb><p class="message" data-v-fc01aedb><bdi data-v-fc01aedb><div><a href="https://github.com/UnrealMultiple">UnrealMultiple</a> | <a href="https://beian.miit.gov.cn/">闽ICP备2024057933号-1</a> | <a href="https://www.gnu.org/licenses/gpl-3.0.zh-cn.html">GPL-3.0许可证</a></div></bdi></p></div></footer><!--[--><!--]--></div><!--[--><!----><!----><!--]--><!--]--></div>
+    <script type="module" src="/assets/app-CN1CwKmq.js" defer></script>
+  </body>
+</html>

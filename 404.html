@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-US" data-appearance="auto">
+  <head>
+    <script>
+      ;(() => {
+        const root = document.documentElement
+        // appearance is injected into this template at build time, so the very
+        // first paint can follow the site config instead of only the browser
+        // preferences and the storage
+        const appearance = root.dataset.appearance || 'auto'
+        const prefersDark = window.matchMedia(
+          '(prefers-color-scheme: dark)',
+        ).matches
+        let isDark = false
+
+        if (appearance === 'force-dark') {
+          isDark = true
+        } else if (appearance === 'force-auto') {
+          isDark = prefersDark
+        } else if (appearance === 'light') {
+          isDark = false
+        } else {
+          const fallback = appearance === 'dark' ? 'dark' : 'auto'
+          const preference =
+            localStorage.getItem('vuepress-color-scheme') || fallback
+
+          isDark = preference === 'auto' ? prefersDark : preference === 'dark'
+        }
+
+        root.dataset.theme = isDark ? 'dark' : 'light'
+      })()
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="generator" content="VuePress 2.0.0-rc.33" />
+    <style>
+      :root {
+        --vp-c-bg: #fff;
+      }
+
+      html[data-theme='dark'] {
+        --vp-c-bg: #1b1b1f;
+      }
+
+      html,
+      body {
+        background-color: var(--vp-c-bg);
+      }
+
+      /* the theme css is loaded asynchronously, so the first paint has to use
+         the theme text color to avoid a flash of the browser default color */
+      body {
+        color: #3c3c43;
+      }
+
+      html[data-theme='dark'] body {
+        color: #dfdfd6;
+      }
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"","description":"404 Not Found"}</script><meta property="og:url" content="http://docs.terraria.ink/404.html"><meta property="og:description" content="404 Not Found"><meta property="og:type" content="website"><meta property="og:locale" content="en-US"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="26x26" href="/images/icons/boom.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="application-name" content="TShock中文插件库"><meta name="apple-mobile-web-app-title" content="TShock中文插件库"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="apple-touch-icon" href="/favicon.ico"><link rel="mask-icon" href="/favicon.ico" color="#3eaf7c"><meta name="msapplication-TileColor" content="#3eaf7c"><meta name="theme-color" content="#3eaf7c"><title></title><meta name="description" content="404 Not Found">
+    <link rel="preload" href="/assets/style-DWq08zIj.css" as="style"><link rel="stylesheet" href="/assets/style-DWq08zIj.css">
+    <link rel="modulepreload" href="/assets/app-CN1CwKmq.js"><link rel="modulepreload" href="/assets/404.html-vv21C0jo.js">
+    
+  </head>
+  <body>
+    <div id="app"><!--[--><div class="vp-theme-container" data-v-810ec27a data-v-9654e69f><!--[--><!--]--><!--[--><span tabindex="-1" data-v-c2a3265f></span><a href="#vp-content" class="vp-skip-link visually-hidden" data-v-c2a3265f>Skip to content</a><!--]--><!----><header class="vp-nav" data-v-9654e69f data-v-0b0d9f1b><div class="vp-navbar has-sidebar top" data-v-0b0d9f1b data-v-d395b915><div class="wrapper" data-v-d395b915><div class="container" data-v-d395b915><div class="title" data-v-d395b915><div class="vp-navbar-title has-sidebar" data-v-d395b915 data-v-345bdd63><a class="route-link title" href="/zh/" data-v-345bdd63><!--[--><!--]--><!--[--><img class="vp-image logo" src="/images/hero.png" alt data-v-1db68470><!--]--><span data-v-345bdd63></span><!--[--><!--]--></a></div></div><div class="content" data-v-d395b915><div class="content-body" data-v-d395b915><!--[--><!--]--><div class="vp-navbar-search search" data-v-d395b915 data-v-9d573118><!--[--><button type="button" class="vp-search-button" aria-label="Search"><svg xmlns="http://www.w3.org/2000/svg" class="icon search-icon" viewBox="0 0 1024 1024" fill="currentColor" aria-label="search icon"><path d="M192 480a256 256 0 1 1 512 0 256 256 0 0 1-512 0m631.776 362.496-143.2-143.168A318.464 318.464 0 0 0 768 480c0-176.736-143.264-320-320-320S128 303.264 128 480s143.264 320 320 320a318.016 318.016 0 0 0 184.16-58.592l146.336 146.368c12.512 12.48 32.768 12.48 45.28 0 12.48-12.512 12.48-32.768 0-45.28"></path></svg><div class="vp-search-placeholder">Search</div><div class="vp-search-key-hints"><kbd class="vp-search-key">Ctrl</kbd><kbd class="vp-search-key">K</kbd></div></button><!--]--></div><!----><!----><div class="vp-nav-appearance vp-navbar-appearance appearance" data-v-d395b915 data-v-ccc329f0><!----><button class="vp-switch vp-switch-appearance" type="button" role="switch" title aria-label="Appearance" aria-checked="false" data-v-ccc329f0 data-v-2f89a53a data-v-f78ae58e><span class="check" data-v-f78ae58e><span class="icon" data-v-f78ae58e><!--[--><span class="vpi-sun sun" aria-hidden="true" data-v-2f89a53a></span><span class="vpi-moon moon" aria-hidden="true" data-v-2f89a53a></span><!--]--></span></span></button></div><ul class="vp-social-links vp-nav-social-links vp-navbar-social-links social-links" data-v-d395b915 data-v-4ac95f57 data-v-4aad2b50><!--[--><li data-v-4aad2b50><a class="vp-social-link no-icon" href="https://github.com/UnrealMultiple/TShockPlugin" aria-label="github" target="_blank" rel="me noopener" data-v-4aad2b50 data-v-c76393c9><iconify-icon class="vp-icon" icon="simple-icons:github" sizing="height" height="1em" data-v-c76393c9></iconify-icon></a></li><!--]--></ul><!----><!--[--><!--]--><button type="button" class="vp-navbar-hamburger hamburger" aria-label="Menu" aria-expanded="false" data-v-d395b915 data-v-2b22377f><span class="container" aria-hidden="true" data-v-2b22377f><span class="top" data-v-2b22377f></span><span class="middle" data-v-2b22377f></span><span class="bottom" data-v-2b22377f></span></span></button></div></div></div></div><div class="divider" data-v-d395b915><div class="divider-line" data-v-d395b915></div></div></div><!----></header><div class="vp-local-nav has-sidebar empty" data-v-9654e69f data-v-10495832><div class="container" data-v-10495832><button type="button" class="menu" aria-expanded="false" aria-controls="vp-sidebar-nav" data-v-10495832><span class="vpi-text-align-start menu-icon" aria-hidden="true" data-v-10495832></span><span class="menu-text" data-v-10495832>Menu</span></button><div class="vp-local-nav-outline-dropdown" style="--vp-vh:0px;" data-allow-mismatch="style" data-v-10495832 data-v-c3fb210c><button type="button" data-v-c3fb210c>Return to top</button><!----></div></div></div><aside class="vp-sidebar" data-v-9654e69f data-v-680bb136><div class="curtain" data-v-680bb136></div><nav class="nav" id="vp-sidebar-nav" aria-labelledby="sidebar-aria-label" tabindex="-1" data-v-680bb136><span class="visually-hidden" id="sidebar-aria-label" data-v-680bb136> Sidebar Navigation </span><!--[--><!--]--><!--[--><div class="no-transition group" data-v-7de8056a><div class="vp-sidebar-item level-0" data-v-7de8056a data-v-67068cc3><!----><!----></div></div><!--]--><!--[--><!--]--></nav></aside><div class="vp-content has-sidebar" id="vp-content" vp-content data-v-9654e69f data-v-4d856dec><!--[--><div class="vp-not-found" data-v-4d856dec data-v-9e1cb8ce><p class="code" data-v-9e1cb8ce>404</p><h1 class="title" data-v-9e1cb8ce><bdi data-v-9e1cb8ce>PAGE NOT FOUND</bdi></h1><div class="divider" data-v-9e1cb8ce></div><blockquote class="quote" data-v-9e1cb8ce><bdi data-v-9e1cb8ce>But if you don&#39;t change your direction, and if you keep looking, you may end up where you are heading.</bdi></blockquote><div class="action" data-v-9e1cb8ce><a class="link" href="/" aria-label="go to home" data-v-9e1cb8ce><bdi data-v-9e1cb8ce>Take me home</bdi></a></div></div><!--]--></div><!----><!--[--><!--]--></div><!--[--><!----><!----><!--]--><!--]--></div>
+    <script type="module" src="/assets/app-CN1CwKmq.js" defer></script>
+  </body>
+</html>
